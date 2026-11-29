@@ -1,6 +1,6 @@
 # Jio STB: supported ADB access and setup notes
 
-This is a safe, model-specific notebook for Android TV boxes in the Jio family. It documents ordinary ADB authorization and what we actually observed. It does not unlock bootloaders, impersonate Jio provisioning/ACS servers, bypass device-owner policy, install a custom ROM, or remove DRM/provider controls.
+This is a safe, model-specific notebook for Android TV boxes in the Jio family. It documents ordinary ADB authorization and what we actually observed. It does not unlock bootloaders, impersonate provider provisioning services, bypass device-owner policy, install a custom ROM, or remove DRM/provider controls.
 
 ## Quick start: user-approved ADB over Wi-Fi
 
@@ -30,10 +30,6 @@ If the TV only supports legacy `adb tcpip 5555`, use it only after the TV itself
 - ADB was authorized and verified on a JMSD200A running Android 11, 32-bit ARM. The earlier JHSC200v3 was not found on ADB during that setup; available Developer options/build details were not established.
 - CleanYourTV/Projectivy behavior and app compatibility on one model are not proof of compatibility on the other.
 - If a carrier firmware hides or locks debugging, there is no supported script in this repository to override that policy. Ask the device provider for an officially supported debug path or use the box normally.
-
-## About “unlock” toolkits
-
-A separate downloaded toolkit in the working folder contains ACS impersonation/root code, a TLS private key, and captured login traffic. It is deliberately excluded from this repository. Publishing, running, or simplifying that material could compromise provider/device-management credentials or the box's boot/security state. Do not place its keys, captures, certificates, or scripts in a Git repository. This project only documents on-screen, user-approved ADB access.
 
 ## Recovery basics
 
