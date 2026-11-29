@@ -1,0 +1,7 @@
+*.pem
+*.key
+*.apk
+*.pcap*
+*pass_front*
+*token*
+*secret*
